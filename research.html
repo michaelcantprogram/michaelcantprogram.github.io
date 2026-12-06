@@ -54,8 +54,8 @@
         <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
             <ul class="nav navbar-nav navbar-left">
                 <li><a href="index.html">Home</a></li>
-                <li class="active"><a href="research.html" aria-current="page">Papers</a></li>
-                <li><a href="projects.html">Projects</a></li>
+                <li class="active"><a href="research.html" aria-current="page">Research</a></li>
+<!--                <li><a href="projects.html">Projects</a></li>-->
                 <li><a href="explore.html">Explore</a></li>
 <!--                <li><a href="courses.html">Courses</a></li>-->
                 <li class="cv-button"><a href="assets/Changdao_He_CV.pdf" target="_blank">CV</a></li>
@@ -67,8 +67,23 @@
 <!-- Page Content -->
 <div class="container-fluid">
     <div class="content">
-        <h1>Papers</h1>
+        <h1>Research</h1>
         <div>
+            <h2 style="display: flex; justify-content: space-between; align-items: center;">Online Throughput Scheduling</h2>
+            <p><strong>Topics:</strong> Online Algorithms, Competitive Analysis</p>
+            <p>How much work can a scheduler complete by its deadlines when jobs arrive over time? We study how the answer
+                depends on whether interrupted jobs can restart or must be permanently dropped. When jobs have equal value
+                and interrupted jobs are dropped, we prove that the best deterministic guarantee is 1/(k+1) of the offline
+                optimum if there are at most k distinct processing times. For weighted jobs, we design optimal 1/4-competitive
+                algorithms when weights are increasing convex functions of processing time or when all jobs have the same processing
+                time and arbitrary weights. We also show that announcing jobs sufficiently early can yield constant competitive
+                guarantees without interrupting any jobs in certain weighted settings.
+            </p>
+            <p><a href="https://www.cs.toronto.edu/~bor/" target="_blank" style="color: #333333">A. Borodin</a>, <strong>C. He</strong>, N. Mottu. <em>arXiv preprint (2026).</em> <a href="https://arxiv.org/abs/2607.16163" target="_blank">arXiv: 2607.16163</a>.</p>
+            <p><strong>C. He.</strong> <em>arXiv preprint (2025).</em> <a href="https://arxiv.org/abs/2510.15318" target="_blank">arXiv:2510.15318</a>.</p>
+            <p>Poster presented at the CSSU Undergraduate Research Conference, University of Toronto (2026). <a href="assets/Posters/Online-Throughput-Scheduling-Poster.pdf" target="_blank"><i>[View Poster]</i></a></p>
+
+
             <h2 style="display: flex; justify-content: space-between; align-items: center;"><a href="https://arxiv.org/abs/2608.23300" target="_blank" style="color: #333333">Evaluating SAT Solver Metrics as Predictors of Human-Perceived Nonogram Difficulty</a></h2>
             <p><strong>Topics:</strong> Human-Perceived Difficulty, SAT Solvers</p>
             <p>This collaborative research investigates whether SAT solver metrics can predict human-perceived difficulty in Nonogram puzzles. Through a user study, the work compares solver statistics—including decisions, propagations,
@@ -79,40 +94,18 @@
 
             <p><strong>C. He</strong>, Y. Ju., <a href="https://www.cs.toronto.edu/~axgao/" target="_blank" style="color: #333333">A. Gao</a>, <a href="https://www.cs.toronto.edu/~calver/" target="_blank" style="color: #333333">J. Calver</a>. </p>
             <p><em>arXiv preprint (2026).</em> <a href="https://arxiv.org/abs/2608.23300" target="_blank">arXiv: 2608.23300</a>.</p>
-
+            <p>Poster presented at the CSSU Undergraduate Research Conference, University of Toronto (2026). <a href="assets/Posters/Human-and-Computational-Measures-of-Nonogram-Puzzle-Difficulty.pdf" target="_blank"><i>[View Poster]</i></a></p>
+            <p class="project-play-link"><a href="nonogram.html"><i>[Demo]</i></a></p>
         </div>
 
+        <h1>Earlier Research</h1>
         <div>
-            <h2 style="display: flex; justify-content: space-between; align-items: center;"><a href="https://arxiv.org/abs/2607.16163" target="_blank" style="color: #333333">Revisiting Real-Time Interval and Throughput Maximization</a></h2>
-            <p><strong>Topics:</strong> Online Algorithms, Competitive Analysis</p>
-            <p>This collaborative research revisits real-time interval scheduling and throughput maximization, extending classical interval scheduling results to the more general throughput setting.
-                The work develops new deterministic competitive algorithms for unweighted, proportionally weighted, and C-Benevolent throughput maximization under preemption–restart, introduces an advance-notice model that enables constant competitive guarantees without preemption,
-                and establishes new bounds for the preemption–revoke model. In particular, it proves that no deterministic online algorithm can achieve a constant competitive ratio when processing times are unrestricted,
-                while providing nearly tight lower and upper bounds for instances with a bounded number of distinct processing times.
-            </p>
-
-            <p><a href="https://www.cs.toronto.edu/~bor/" target="_blank" style="color: #333333">A. Borodin</a>, <strong>C. He</strong>, N. Mottu. </p>
-            <p><em>arXiv preprint (2026).</em> <a href="https://arxiv.org/abs/2607.16163" target="_blank">arXiv: 2607.16163</a>. </p>
-
+            <h2 style="display: flex; justify-content: space-between; align-items: center;">Designing and Evaluating AI Agents for Othello</h2>
+            <p><strong>Topics:</strong> Artificial Intelligence, Game AI, Search Algorithms</p>
+            <p>I developed a modular <a href="https://en.wikipedia.org/wiki/Reversi#Othello" target="_blank" style="color: #333333">Othello (Reversi)</a> engine and a suite of game-playing agents, beginning with minimax search and alpha-beta pruning using parity, mobility, stability, and corner heuristics. I then extended the project with Monte Carlo Tree Search agents, comparing rollout policies, expansion strategies, and exploration constants through large-scale performance evaluations.</p>
+            <p>Poster presented at the Undergraduate Summer Research Showcase, University of Toronto (2025). <a href="assets/Posters/Poster_Othello.pdf" target="_blank"><i>[View Poster]</i></a></p>
+            <p class="project-play-link"><a href="othello.html"><i>[Demo]</i></a></p>
         </div>
-
-        <div>
-            <h2 style="display: flex; justify-content: space-between; align-items: center;"><a href="https://arxiv.org/abs/2510.15318" target="_blank" style="color: #333333">Revoke vs. Restart in Unweighted Throughput Scheduling</a></h2>
-            <p><strong>Topics:</strong> Online Algorithms, Competitive Analysis</p>
-            <p>This independent research investigates the preemption–revoke model for online throughput scheduling, where a running job may be aborted but cannot be restarted.
-                The study proves that no deterministic online algorithm can achieve a constant competitive ratio in this setting. Using an adversarial construction that recursively embeds three-job instances,
-                it shows that the ratio can be forced arbitrarily close to zero. The result contrasts sharply with the preemption–restart model, where a 1/2-competitive deterministic algorithm is known,
-                highlighting how irrevocable revocation fundamentally limits online schedulability.
-            </p>
-
-            <p>Supervised by Professor <a href="https://www.cs.toronto.edu/~bor/" target="_blank">Allan Borodin</a> at the University of Toronto.</p>
-
-            <p><strong>C. He</strong>. </p>
-            <p><em>arXiv preprint (2025).</em> <a href="https://arxiv.org/abs/2510.15318" target="_blank">arXiv: 2510.15318</a></p>
-
-            <p>Poster presented at the CSSU Undergraduate Research Conference, University of Toronto (2026). <a href="assets/Posters/Online-Throughput-Scheduling-Poster.pdf" target="_blank"><i>[View Poster]</i></a></p>
-        </div>
-
     </div>
 </div>
 
